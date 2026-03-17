@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">mind-assist</string>
+    <string name="title_activity_main">mind-assist</string>
+    <string name="package_name">com.mindassist.app</string>
+    <string name="custom_url_scheme">com.mindassist.app</string>
+</resources>
